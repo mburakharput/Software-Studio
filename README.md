@@ -4,7 +4,7 @@ A collection of desktop applications and software projects by mburakharput.
 
 # 🚀 Software Studio
 
-### Independent Software Projects by MBurakHarput
+### Independent Software Projects by mburakharput
 
 Windows uygulamaları, masaüstü araçları, tarayıcı eklentileri ve üretkenlik çözümleri.
 
@@ -96,6 +96,6 @@ Her projenin lisans ve kullanım koşulları kendi deposunda belirtilir. Bir pro
 
 **Software Studio**
 
-*Built with care by MBurakHarput.*
+*Built with care by mburakharput.*
 
 </div>
