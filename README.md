@@ -1,14 +1,13 @@
-# Software-Studio
-A collection of desktop applications and software projects by mburakharput.
 <div align="center">
 
 # 🚀 Software Studio
 
-### Independent Software Projects by mburakharput
+### Independent Software Projects by `mburakharput`
 
-Windows uygulamaları, masaüstü araçları, tarayıcı eklentileri ve üretkenlik çözümleri.
+**Windows masaüstü uygulamaları, eğitim araçları, medya yardımcıları ve tarayıcı eklentileri.**
 
-[📦 İndirmeler](https://github.com/mburakharput/Software-Releases/releases) · [💻 Kaynak Kodları](https://github.com/mburakharput?tab=repositories) · [🛠️ Projeler](https://github.com/mburakharput)
+[![İndirmeler](https://img.shields.io/badge/İndirmeler-Software%20Releases-4F46E5?style=for-the-badge)](https://github.com/mburakharput/Software-Releases/releases)
+[![Depolar](https://img.shields.io/badge/Kaynak%20Kodları-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/mburakharput?tab=repositories)
 
 </div>
 
@@ -16,86 +15,77 @@ Windows uygulamaları, masaüstü araçları, tarayıcı eklentileri ve üretken
 
 ## 👋 Hakkında
 
-Software Studio, farklı ihtiyaçlara yönelik geliştirilen bağımsız yazılım projelerinin merkezî kataloğudur.
+**Software Studio**, farklı günlük ve profesyonel ihtiyaçlara yönelik geliştirilen bağımsız yazılım projelerinin merkezî kataloğudur.
 
-Projeler; kullanıcı deneyimi, güvenilirlik, yerel veri kontrolü ve iş akışlarını kolaylaştırma hedefleriyle geliştirilmektedir.
+Projeler; **kullanıcı deneyimi, güvenilirlik, yerel veri kontrolü (local-first)** ve iş akışlarını hızlandırma ilkeleriyle geliştirilmektedir. Her uygulamanın kaynak kodu kendi GitHub deposunda, yayınlanmış Windows kurulum paketleri ise ortak [Software Releases](https://github.com/mburakharput/Software-Releases) deposunda sunulur.
 
-Her uygulamanın kaynak kodu kendi GitHub deposunda tutulur. Yayınlanmış kurulum dosyaları ve güncelleme paketleri ise ortak dağıtım deposunda sunulur.
+---
 
 ## 🧩 Projeler
 
-### 🎓 Eğitim ve Üretkenlik
+### 📚 Kültür, Eğitim ve Üretkenlik
 
-| Proje | Açıklama | Kaynak |
-|---|---|---|
-| **Öğretmen Asistanı** | Sınav hazırlama, eğitim materyalleri oluşturma ve öğretmen iş akışlarını kolaylaştırma uygulaması. | [Kaynak kodu](https://github.com/mburakharput/Ogretmen-Asistani) |
-| **e-Okul Yardımcısı** | e-Okul üzerindeki öğretmen işlemlerini kolaylaştırmaya yönelik tarayıcı eklentisi. | [Kaynak kodu](https://github.com/mburakharput/e-Okul-Yardimcisi-Eklentisi) |
+| Proje | Teknoloji | Açıklama | Kaynak |
+| :--- | :--- | :--- | :--- |
+| **Libretto** | Python · FastAPI · SQLite | Türkçe yayınevi kitap dizilerini otomatik takip eden, Excel listeleriyle çift yönlü senkronize çalışan yerel kişisel kütüphane uygulaması. | [Kaynak kodu](https://github.com/mburakharput/Libretto) |
+| **Öğretmen Asistanı** | Next.js · TypeScript · Electron | Sınav hazırlama, dinleme sınavı, yerel yapay zekâ soru önerisi ve öğretmen iş akışlarını kolaylaştıran masaüstü uygulaması. | [Kaynak kodu](https://github.com/mburakharput/Ogretmen-Asistani) |
+| **e-Okul Yardımcısı** | JavaScript · Manifest V3 | e-Okul üzerindeki not, tarih, kitaplık, fotoğraf ve öğrenci listesi işlemlerini kolaylaştıran tarayıcı eklentisi. | [Kaynak kodu](https://github.com/mburakharput/e-Okul-Yardimcisi-Eklentisi) |
 
 ### 🖥️ Windows ve Masaüstü Uygulamaları
 
-| Proje | Açıklama | Kaynak |
-|---|---|---|
-| **MediAsist** | Film ve dizi arşivlerini düzenleme, medya dosyalarını adlandırma ve medya işleme uygulaması. | [Kaynak kodu](https://github.com/mburakharput/MediAsist) |
-| **PackPilot** | Farklı yazılım teknolojileri için derleme, test, paketleme ve dağıtım yönetimi aracı. | [Kaynak kodu](https://github.com/mburakharput/PackPilot) |
-| **ParaNoya** | Bireysel ve aile finansı, hesaplar, gelir-gider, kredi kartları ve finansal belge yönetimi uygulaması. | [Kaynak kodu](https://github.com/mburakharput/ParaNoya) |
-| **RunDows** | Windows program yönetimi, güncelleme, sürücü bilgileri ve sistem bakım aracı. | [Kaynak kodu](https://github.com/mburakharput/RunDows) |
-| **Mizansen** | Fotoğraf ve video arşivlerini düzenleme ve yönetme uygulaması. | [Kaynak kodu](https://github.com/mburakharput/Mizansen) |
-| **Video Rip Studio** | FFmpeg tabanlı video dönüştürme, filtreleme ve iş kuyruğu yönetimi uygulaması. | [Kaynak kodu](https://github.com/mburakharput/Video-Rip-Studio) |
-| **Playlist Studio** | Spotify çalma listelerini düzenleme, karşılaştırma, yedekleme ve yönetme aracı. | [Kaynak kodu](https://github.com/mburakharput/Playlist-Studio) |
-| **ZapSnap** | TV kanal listelerini düzenleme, filtreleme, sınıflandırma ve içe aktarma aracı. | [Kaynak kodu](https://github.com/mburakharput/ZapSnap) |
-| **Kapcatch** | Tarayıcı ve masaüstü üzerinden desteklenen web medya içeriklerini yönetme ve indirme aracı. | [Kaynak kodu](https://github.com/mburakharput/Kapcatch) |
+| Proje | Teknoloji | Açıklama | Kaynak |
+| :--- | :--- | :--- | :--- |
+| **MediAsist** | Rust · Tauri 2 · React | Dizi ve film arşivlerini düzenleme, adlandırma, altyazı ve MKV işleme asistanı. | [Kaynak kodu](https://github.com/mburakharput/MediAsist) |
+| **PackPilot** | Python · PySide6 | Farklı yazılım teknolojileri için derleme, regresyon testi, Windows Sandbox doğrulama ve yayın yönetim merkezi. | [Kaynak kodu](https://github.com/mburakharput/PackPilot) |
+| **ParaNoya** | Python · PySide6 | Bireysel ve aile finansı, banka hesapları, kredi kartları, taksitler ve akıllı belge merkezi. | [Kaynak kodu](https://github.com/mburakharput/ParaNoya) |
+| **RunDows** | Python · PySide6 | Windows program kurulum/güncelleme, OEM sürücü keşfi, sürücü yedekleme ve sistem bakım aracı. | [Kaynak kodu](https://github.com/mburakharput/RunDows) |
+| **Mizansen** | Python · PySide6 · ONNX | Yerel fotoğraf/video arşivi, yüz eşleştirme, akıllı gruplama ve güvenli klasör tasnifi uygulaması. | [Kaynak kodu](https://github.com/mburakharput/Mizansen) |
+| **Video Rip Studio** | Python · PySide6 · FFmpeg | FFmpeg tabanlı video dönüştürme, filtreleme, karşılaştırma ve kurtarılabilir iş kuyruğu yönetimi. | [Kaynak kodu](https://github.com/mburakharput/Video-Rip-Studio) |
+| **Playlist Studio** | Python · Tkinter · Spotify | Spotify çalma listelerini düzenleme, karşılaştırma, içe aktarma, yedekleme ve Hareketli/Slow sınıflandırma aracı. | [Kaynak kodu](https://github.com/mburakharput/Playlist-Studio) |
+| **ZapSnap** | Python · Tkinter | TV kanal listelerini sıralama, filtreleme, otomatik sınıflandırma ve cihaz formatlarından içe aktarma aracı. | [Kaynak kodu](https://github.com/mburakharput/ZapSnap) |
+| **Kapcatch** | Python · PySide6 · React | Chrome/Edge eklentisiyle eşleşen, kullanıcı onaylı web medya indirme ve toplu görsel ZIP aracı. | [Kaynak kodu](https://github.com/mburakharput/Kapcatch) |
 
 ### 🌐 Tarayıcı Eklentileri
 
-| Proje | Açıklama | Kaynak |
-|---|---|---|
-| **İzrota** | Film ve dizi sayfalarında alternatif dosya ve torrent bağlantılarını arayan tarayıcı eklentisi. | [Kaynak kodu](https://github.com/mburakharput/izrota) |
+| Proje | Teknoloji | Açıklama | Kaynak |
+| :--- | :--- | :--- | :--- |
+| **İzrota** | JavaScript · Manifest V3 | Film ve dizi sayfalarında alternatif dosya, sezon parçası ve torrent bağlantılarını arayan Microsoft Edge eklentisi. | [Kaynak kodu](https://github.com/mburakharput/izrota) |
+
+---
 
 ## 📦 İndirmeler ve Sürümler
 
-Yayınlanmış uygulamaların kurulum dosyaları, sürüm paketleri ve güncelleme varlıkları merkezî dağıtım deposunda bulunur.
+Yayınlanmış kurulum dosyaları, sürüm paketleri ve güncelleme varlıkları merkezî dağıtım deposunda sunulur:
 
 ### [Software Releases →](https://github.com/mburakharput/Software-Releases)
 
-Buradan:
-- Yayınlanmış uygulama sürümlerine ulaşabilir,
-- Windows kurulum dosyalarını indirebilir,
-- Sürüm notlarını inceleyebilir,
-- Güncelleme paketlerini edinebilirsiniz.
+- Doğrulanmış Windows kurulum dosyaları (`Setup.exe`)
+- Sürüm notları ve değişiklik geçmişi
+- İmzalı uygulama içi güncelleme paketleri
 
-**Not:** Kaynak kod depolarındaki ZIP arşivleri geliştirme kaynaklarıdır. Son kullanıcı kurulumları için ilgili yayın paketlerini kullanın.
+*(Not: Kaynak kod depolarındaki ZIP arşivleri geliştirme amaçlıdır. Son kullanıcı kurulumları için yayın paketlerini kullanın.)*
 
-## 🏗️ Proje Mimarisi
+---
 
-Software Studio üç temel bölümden oluşur:
+## 🏗️ Ekosistem Mimarisi
 
-| Bölüm | Sorumluluk |
-|---|---|
-| **Source Repositories** | Uygulamaların kaynak kodları ve geliştirme geçmişleri |
-| **Software Studio** | Bütün projelerin merkezî kataloğu |
-| **Software Releases** | Kurulum dosyaları, sürümler ve güncelleme paketleri |
+| Katman | Sorumluluk |
+| :--- | :--- |
+| **Source Repositories** | Her uygulamanın bağımsız kaynak kodu, testleri ve geliştirme geçmişi |
+| **Software Studio** | Tüm projelerin merkezî vitrini ve kataloğu |
+| **Software Releases** | İmzalı kurulum dosyaları, sürümler ve güncelleme manifestleri |
 
-Bu yapı sayesinde her uygulama bağımsız olarak geliştirilebilir ve yayımlanabilir.
+---
 
-## 🔐 Güvenlik
+## 🔐 Güvenlik & Lisans
 
-Projelerin kaynak kodları herkese açıktır.
-
-- Özel erişim anahtarları ve parolalar kaynak koduna eklenmemelidir.
-- İmzalama özel anahtarları dağıtım paketlerine veya kaynak depolarına konulmamalıdır.
-- Kişisel veriler ve yerel kullanıcı veritabanları depolarda tutulmamalıdır.
-- Her uygulamanın kendi güvenlik ve güncelleme mekanizması geçerlidir.
-
-## 📄 Lisans
-
-Her projenin lisans ve kullanım koşulları kendi deposunda belirtilir. Bir projeye ait lisans diğer projelere otomatik olarak uygulanmaz.
+- Özel erişim anahtarları, parolalar, imzalama özel anahtarları ve kişisel veritabanları kaynak depolarında tutulmaz.
+- Her projenin lisans ve kullanım koşulları kendi deposunda belirtilir.
 
 ---
 
 <div align="center">
 
-**Software Studio**
-
-*Built with care by mburakharput.*
+**Software Studio** · *Built with care by [mburakharput](https://github.com/mburakharput).*
 
 </div>
