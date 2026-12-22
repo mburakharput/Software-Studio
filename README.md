@@ -2,24 +2,24 @@
 
 # 🚀 Software Studio
 
-### Independent software projects by Mehmet Burak Harput
+### Independent Software Projects by Mehmet Burak Harput
 
 **Desktop applications · Developer tools · Education · Media · Browser extensions**
 
-[English](#english) · [Türkçe](#türkçe)
+[![English](https://img.shields.io/badge/Language-English-2563EB?style=for-the-badge)](#english) [![Türkçe](https://img.shields.io/badge/Dil-Türkçe-E30A17?style=for-the-badge)](#türkçe)
 
-[![GitHub](https://img.shields.io/badge/GitHub-mburakharput-181717?logo=github)](https://github.com/mburakharput)
-[![Projects](https://img.shields.io/badge/Projects-13-4F46E5)](#project-catalog)
-[![Releases](https://img.shields.io/badge/Windows-Releases-0078D4)](https://github.com/mburakharput/Software-Releases/releases)
+[![GitHub](https://img.shields.io/badge/GitHub-mburakharput-181717?style=for-the-badge&logo=github)](https://github.com/mburakharput)
+[![Projects](https://img.shields.io/badge/Projects-13-4F46E5?style=for-the-badge)](#project-catalog)
+[![Releases](https://img.shields.io/badge/Windows-Releases-0078D4?style=for-the-badge&logo=windows)](https://github.com/mburakharput/Software-Releases/releases)
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?logo=rust)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react)
-![Tauri](https://img.shields.io/badge/Tauri-242424?logo=tauri)
-![Electron](https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=white)
-![Qt](https://img.shields.io/badge/Qt-41CD52?logo=qt&logoColor=white)
-![ONNX](https://img.shields.io/badge/ONNX-005CED?logo=onnx)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react)
+![Tauri](https://img.shields.io/badge/Tauri-168D9C?style=for-the-badge&logo=tauri)
+![Electron](https://img.shields.io/badge/Electron-287C9E?style=for-the-badge&logo=electron&logoColor=white)
+![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
+![ONNX](https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx)
 
 </div>
 
