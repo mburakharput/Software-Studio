@@ -9,7 +9,7 @@
 [![English](https://img.shields.io/badge/Language-English-2563EB?style=for-the-badge)](#english) [![Türkçe](https://img.shields.io/badge/Dil-Türkçe-E30A17?style=for-the-badge)](#türkçe)
 
 [![GitHub](https://img.shields.io/badge/GitHub-mburakharput-181717?style=for-the-badge&logo=github)](https://github.com/mburakharput)
-[![Projects](https://img.shields.io/badge/Projects-13-4F46E5?style=for-the-badge)](#project-catalog)
+[![Projects](https://img.shields.io/badge/Projects-14-4F46E5?style=for-the-badge)](#project-catalog)
 [![Releases](https://img.shields.io/badge/Windows-Releases-0078D4?style=for-the-badge&logo=windows)](https://github.com/mburakharput/Software-Releases/releases)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -44,6 +44,7 @@ I am an independent software developer building practical tools for everyday and
 | Project | Technology | Description |
 | --- | --- | --- |
 | [**Libretto**](https://github.com/mburakharput/Libretto) | Python · FastAPI · SQLite | Local personal library with automated tracking of Turkish publishers’ book series and two-way Excel synchronization. |
+| [**Monetra**](https://github.com/mburakharput/Monetra) | Python · PySide6 · ONNX · JavaScript | Banknote and coin collection management, world currency atlas, local photo matching, valuation analysis and mobile collection companion (in development). |
 | [**Öğretmen Asistanı**](https://github.com/mburakharput/Ogretmen-Asistani) | Next.js · TypeScript · Electron | Desktop tools for exam preparation, listening assessments, local AI-assisted question suggestions and teacher workflows. |
 | [**e-Okul Yardımcısı**](https://github.com/mburakharput/e-Okul-Yardimcisi-Eklentisi) | JavaScript · Manifest V3 | Browser extension streamlining grades, dates, library records, photos and student lists in e-Okul. |
 
@@ -96,6 +97,7 @@ Projeler; **kullanıcı deneyimi, güvenilirlik, yerel veri kontrolü (local-fir
 | Proje | Teknoloji | Açıklama | Kaynak |
 | :--- | :--- | :--- | :--- |
 | **Libretto** | Python · FastAPI · SQLite | Türkçe yayınevi kitap dizilerini otomatik takip eden, Excel listeleriyle çift yönlü senkronize çalışan yerel kişisel kütüphane uygulaması. | [Kaynak kodu](https://github.com/mburakharput/Libretto) |
+| **Monetra** | Python · PySide6 · ONNX · JavaScript | Banknot ve madeni para koleksiyonu, dünya paraları atlası, yerel fotoğraf eşleştirme, değer analizi ve mobil koleksiyon yardımcısı (geliştirme aşamasında). | [Kaynak kodu](https://github.com/mburakharput/Monetra) |
 | **Öğretmen Asistanı** | Next.js · TypeScript · Electron | Sınav hazırlama, dinleme sınavı, yerel yapay zekâ soru önerisi ve öğretmen iş akışlarını kolaylaştıran masaüstü uygulaması. | [Kaynak kodu](https://github.com/mburakharput/Ogretmen-Asistani) |
 | **e-Okul Yardımcısı** | JavaScript · Manifest V3 | e-Okul üzerindeki not, tarih, kitaplık, fotoğraf ve öğrenci listesi işlemlerini kolaylaştıran tarayıcı eklentisi. | [Kaynak kodu](https://github.com/mburakharput/e-Okul-Yardimcisi-Eklentisi) |
 
