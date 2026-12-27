@@ -40,33 +40,153 @@ Projeler; **kullanıcı deneyimi, güvenilirlik, yerel veri kontrolü (local-fir
 
 #### 📚 Kültür, Eğitim ve Üretkenlik
 
-| Proje | Teknoloji | Açıklama | Kaynak |
-| :--- | :--- | :--- | :--- |
-| <img src="assets/logos/libretto.png" width="24" height="24" alt="">&nbsp;**Libretto** | Python · FastAPI · SQLite | Türkçe yayınevi kitap dizilerini otomatik takip eden, Excel listeleriyle çift yönlü senkronize çalışan yerel kişisel kütüphane uygulaması. | [Kaynak kodu](https://github.com/mburakharput/Libretto) |
-| <img src="assets/logos/monetra.png" width="24" height="24" alt="">&nbsp;**Monetra** | Python · PySide6 · ONNX · JavaScript | Banknot ve madeni para koleksiyonu, dünya paraları atlası, yerel fotoğraf eşleştirme, değer analizi ve mobil koleksiyon yardımcısı (geliştirme aşamasında). | [Kaynak kodu](https://github.com/mburakharput/Monetra) |
-| <img src="assets/logos/ogretmen-asistani.png" width="24" height="24" alt="">&nbsp;**Öğretmen&nbsp;Asistanı** | Next.js · TypeScript · Electron | Sınav hazırlama, dinleme sınavı, yerel yapay zekâ soru önerisi ve öğretmen iş akışlarını kolaylaştıran masaüstü uygulaması. | [Kaynak kodu](https://github.com/mburakharput/Ogretmen-Asistani) |
+<table>
+  <thead>
+    <tr>
+      <th colspan="2" width="220" align="left">Proje</th>
+      <th align="left">Teknoloji</th>
+      <th align="left">Açıklama</th>
+      <th align="left">Kaynak</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="32" align="center" valign="middle"><img src="assets/logos/libretto.png" width="24" height="24" alt="" align="middle"></td>
+      <td width="180" align="left" valign="middle"><strong>Libretto</strong></td>
+      <td align="left" valign="middle">Python · FastAPI · SQLite</td>
+      <td align="left" valign="middle">Türkçe yayınevi kitap dizilerini otomatik takip eden, Excel listeleriyle çift yönlü senkronize çalışan yerel kişisel kütüphane uygulaması.</td>
+      <td align="left" valign="middle"><a href="https://github.com/mburakharput/Libretto">Kaynak kodu</a></td>
+    </tr>
+    <tr>
+      <td width="32" align="center" valign="middle"><img src="assets/logos/monetra.png" width="24" height="24" alt="" align="middle"></td>
+      <td width="180" align="left" valign="middle"><strong>Monetra</strong></td>
+      <td align="left" valign="middle">Python · PySide6 · ONNX · JavaScript</td>
+      <td align="left" valign="middle">Banknot ve madeni para koleksiyonu, dünya paraları atlası, yerel fotoğraf eşleştirme, değer analizi ve mobil koleksiyon yardımcısı (geliştirme aşamasında).</td>
+      <td align="left" valign="middle"><a href="https://github.com/mburakharput/Monetra">Kaynak kodu</a></td>
+    </tr>
+    <tr>
+      <td width="32" align="center" valign="middle"><img src="assets/logos/ogretmen-asistani.png" width="24" height="24" alt="" align="middle"></td>
+      <td width="180" align="left" valign="middle"><strong>Öğretmen&nbsp;Asistanı</strong></td>
+      <td align="left" valign="middle">Next.js · TypeScript · Electron</td>
+      <td align="left" valign="middle">Sınav hazırlama, dinleme sınavı, yerel yapay zekâ soru önerisi ve öğretmen iş akışlarını kolaylaştıran masaüstü uygulaması.</td>
+      <td align="left" valign="middle"><a href="https://github.com/mburakharput/Ogretmen-Asistani">Kaynak kodu</a></td>
+    </tr>
+  </tbody>
+</table>
 
 #### 🖥️ Windows ve Masaüstü Uygulamaları
 
-| Proje | Teknoloji | Açıklama | Kaynak |
-| :--- | :--- | :--- | :--- |
-| <img src="assets/logos/fm-origins.png" width="24" height="24" alt="">&nbsp;**FM&nbsp;Origins** | C# · .NET 8 · Avalonia UI · SQLite | Football Manager 26 için oyuncu kökeni, çift vatandaşlık ve millî takım uygunluğu araştırma, onay ve editör verisi dışa aktarma aracı. | [Kaynak kodu](https://github.com/mburakharput/FM-Origins) |
-| <img src="assets/logos/mediasist.png" width="24" height="24" alt="">&nbsp;**MediAsist** | Rust · Tauri 2 · React | Dizi ve film arşivlerini düzenleme, adlandırma, altyazı ve MKV işleme asistanı. | [Kaynak kodu](https://github.com/mburakharput/MediAsist) |
-| <img src="assets/logos/packpilot.png" width="24" height="24" alt="">&nbsp;**PackPilot** | Python · PySide6 | Farklı yazılım teknolojileri için derleme, regresyon testi, Windows Sandbox doğrulama ve yayın yönetim merkezi. | [Kaynak kodu](https://github.com/mburakharput/PackPilot) |
-| <img src="assets/logos/paranoya.png" width="24" height="24" alt="">&nbsp;**ParaNoya** | Python · PySide6 | Bireysel ve aile finansı, banka hesapları, kredi kartları, taksitler ve akıllı belge merkezi. | [Kaynak kodu](https://github.com/mburakharput/ParaNoya) |
-| <img src="assets/logos/rundows.svg" width="24" height="24" alt="">&nbsp;**RunDows** | Python · PySide6 | Windows program kurulum/güncelleme, OEM sürücü keşfi, sürücü yedekleme ve sistem bakım aracı. | [Kaynak kodu](https://github.com/mburakharput/RunDows) |
-| <img src="assets/logos/mizansen.png" width="24" height="24" alt="">&nbsp;**Mizansen** | Python · PySide6 · ONNX | Yerel fotoğraf/video arşivi, yüz eşleştirme, akıllı gruplama ve güvenli klasör tasnifi uygulaması. | [Kaynak kodu](https://github.com/mburakharput/Mizansen) |
-| <img src="assets/logos/video-rip-studio.png" width="24" height="24" alt="">&nbsp;**Video&nbsp;Rip&nbsp;Studio** | Python · PySide6 · FFmpeg | FFmpeg tabanlı video dönüştürme, filtreleme, karşılaştırma ve kurtarılabilir iş kuyruğu yönetimi. | [Kaynak kodu](https://github.com/mburakharput/Video-Rip-Studio) |
-| <img src="assets/logos/playlist-studio.png" width="24" height="24" alt="">&nbsp;**Playlist&nbsp;Studio** | Python · Tkinter · Spotify | Spotify çalma listelerini düzenleme, karşılaştırma, içe aktarma, yedekleme ve Hareketli/Slow sınıflandırma aracı. | [Kaynak kodu](https://github.com/mburakharput/Playlist-Studio) |
-| <img src="assets/logos/zapsnap.png" width="24" height="24" alt="">&nbsp;**ZapSnap** | Python · PySide6 | TV kanal listelerini sıralama, filtreleme, otomatik sınıflandırma ve cihaz formatlarından içe aktarma aracı. | [Kaynak kodu](https://github.com/mburakharput/ZapSnap) |
-| <img src="assets/logos/kapcatch.png" width="24" height="24" alt="">&nbsp;**Kapcatch** | Python · PySide6 · React | Chrome/Edge eklentisiyle eşleşen, kullanıcı onaylı web medya indirme ve toplu görsel ZIP aracı. | [Kaynak kodu](https://github.com/mburakharput/Kapcatch) |
+<table>
+  <thead>
+    <tr>
+      <th colspan="2" width="220" align="left">Proje</th>
+      <th align="left">Teknoloji</th>
+      <th align="left">Açıklama</th>
+      <th align="left">Kaynak</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="32" align="center" valign="middle"><img src="assets/logos/fm-origins.png" width="24" height="24" alt="" align="middle"></td>
+      <td width="180" align="left" valign="middle"><strong>FM&nbsp;Origins</strong></td>
+      <td align="left" valign="middle">C# · .NET 8 · Avalonia UI · SQLite</td>
+      <td align="left" valign="middle">Football Manager 26 için oyuncu kökeni, çift vatandaşlık ve millî takım uygunluğu araştırma, onay ve editör verisi dışa aktarma aracı.</td>
+      <td align="left" valign="middle"><a href="https://github.com/mburakharput/FM-Origins">Kaynak kodu</a></td>
+    </tr>
+    <tr>
+      <td width="32" align="center" valign="middle"><img src="assets/logos/mediasist.png" width="24" height="24" alt="" align="middle"></td>
+      <td width="180" align="left" valign="middle"><strong>MediAsist</strong></td>
+      <td align="left" valign="middle">Rust · Tauri 2 · React</td>
+      <td align="left" valign="middle">Dizi ve film arşivlerini düzenleme, adlandırma, altyazı ve MKV işleme asistanı.</td>
+      <td align="left" valign="middle"><a href="https://github.com/mburakharput/MediAsist">Kaynak kodu</a></td>
+    </tr>
+    <tr>
+      <td width="32" align="center" valign="middle"><img src="assets/logos/packpilot.png" width="24" height="24" alt="" align="middle"></td>
+      <td width="180" align="left" valign="middle"><strong>PackPilot</strong></td>
+      <td align="left" valign="middle">Python · PySide6</td>
+      <td align="left" valign="middle">Farklı yazılım teknolojileri için derleme, regresyon testi, Windows Sandbox doğrulama ve yayın yönetim merkezi.</td>
+      <td align="left" valign="middle"><a href="https://github.com/mburakharput/PackPilot">Kaynak kodu</a></td>
+    </tr>
+    <tr>
+      <td width="32" align="center" valign="middle"><img src="assets/logos/paranoya.png" width="24" height="24" alt="" align="middle"></td>
+      <td width="180" align="left" valign="middle"><strong>ParaNoya</strong></td>
+      <td align="left" valign="middle">Python · PySide6</td>
+      <td align="left" valign="middle">Bireysel ve aile finansı, banka hesapları, kredi kartları, taksitler ve akıllı belge merkezi.</td>
+      <td align="left" valign="middle"><a href="https://github.com/mburakharput/ParaNoya">Kaynak kodu</a></td>
+    </tr>
+    <tr>
+      <td width="32" align="center" valign="middle"><img src="assets/logos/rundows.svg" width="24" height="24" alt="" align="middle"></td>
+      <td width="180" align="left" valign="middle"><strong>RunDows</strong></td>
+      <td align="left" valign="middle">Python · PySide6</td>
+      <td align="left" valign="middle">Windows program kurulum/güncelleme, OEM sürücü keşfi, sürücü yedekleme ve sistem bakım aracı.</td>
+      <td align="left" valign="middle"><a href="https://github.com/mburakharput/RunDows">Kaynak kodu</a></td>
+    </tr>
+    <tr>
+      <td width="32" align="center" valign="middle"><img src="assets/logos/mizansen.png" width="24" height="24" alt="" align="middle"></td>
+      <td width="180" align="left" valign="middle"><strong>Mizansen</strong></td>
+      <td align="left" valign="middle">Python · PySide6 · ONNX</td>
+      <td align="left" valign="middle">Yerel fotoğraf/video arşivi, yüz eşleştirme, akıllı gruplama ve güvenli klasör tasnifi uygulaması.</td>
+      <td align="left" valign="middle"><a href="https://github.com/mburakharput/Mizansen">Kaynak kodu</a></td>
+    </tr>
+    <tr>
+      <td width="32" align="center" valign="middle"><img src="assets/logos/video-rip-studio.png" width="24" height="24" alt="" align="middle"></td>
+      <td width="180" align="left" valign="middle"><strong>Video&nbsp;Rip&nbsp;Studio</strong></td>
+      <td align="left" valign="middle">Python · PySide6 · FFmpeg</td>
+      <td align="left" valign="middle">FFmpeg tabanlı video dönüştürme, filtreleme, karşılaştırma ve kurtarılabilir iş kuyruğu yönetimi.</td>
+      <td align="left" valign="middle"><a href="https://github.com/mburakharput/Video-Rip-Studio">Kaynak kodu</a></td>
+    </tr>
+    <tr>
+      <td width="32" align="center" valign="middle"><img src="assets/logos/playlist-studio.png" width="24" height="24" alt="" align="middle"></td>
+      <td width="180" align="left" valign="middle"><strong>Playlist&nbsp;Studio</strong></td>
+      <td align="left" valign="middle">Python · Tkinter · Spotify</td>
+      <td align="left" valign="middle">Spotify çalma listelerini düzenleme, karşılaştırma, içe aktarma, yedekleme ve Hareketli/Slow sınıflandırma aracı.</td>
+      <td align="left" valign="middle"><a href="https://github.com/mburakharput/Playlist-Studio">Kaynak kodu</a></td>
+    </tr>
+    <tr>
+      <td width="32" align="center" valign="middle"><img src="assets/logos/zapsnap.png" width="24" height="24" alt="" align="middle"></td>
+      <td width="180" align="left" valign="middle"><strong>ZapSnap</strong></td>
+      <td align="left" valign="middle">Python · PySide6</td>
+      <td align="left" valign="middle">TV kanal listelerini sıralama, filtreleme, otomatik sınıflandırma ve cihaz formatlarından içe aktarma aracı.</td>
+      <td align="left" valign="middle"><a href="https://github.com/mburakharput/ZapSnap">Kaynak kodu</a></td>
+    </tr>
+    <tr>
+      <td width="32" align="center" valign="middle"><img src="assets/logos/kapcatch.png" width="24" height="24" alt="" align="middle"></td>
+      <td width="180" align="left" valign="middle"><strong>Kapcatch</strong></td>
+      <td align="left" valign="middle">Python · PySide6 · React</td>
+      <td align="left" valign="middle">Chrome/Edge eklentisiyle eşleşen, kullanıcı onaylı web medya indirme ve toplu görsel ZIP aracı.</td>
+      <td align="left" valign="middle"><a href="https://github.com/mburakharput/Kapcatch">Kaynak kodu</a></td>
+    </tr>
+  </tbody>
+</table>
 
 #### 🌐 Tarayıcı Eklentileri
 
-| Proje | Teknoloji | Açıklama | Kaynak |
-| :--- | :--- | :--- | :--- |
-| <img src="assets/logos/e-okul-plus.png" width="24" height="24" alt="">&nbsp;**e-Okul+** | JavaScript · Manifest V3 | e-Okul üzerinde not, sınav/proje tarihleri, karne görüşleri, gelişim düzeyleri, kitaplık, çevrimdışı fotoğraf hazırlama ve sınıf listesi işlemlerini yerel olarak kolaylaştıran Chrome/Edge eklentisi. | [Kaynak kodu](https://github.com/mburakharput/e-Okul-Plus) |
-| <img src="assets/logos/izrota.svg" width="24" height="24" alt="">&nbsp;**İzrota** | JavaScript · Manifest V3 | Film ve dizi sayfalarında alternatif dosya, sezon parçası ve torrent bağlantılarını arayan Microsoft Edge eklentisi. | [Kaynak kodu](https://github.com/mburakharput/izrota) |
+<table>
+  <thead>
+    <tr>
+      <th colspan="2" width="220" align="left">Proje</th>
+      <th align="left">Teknoloji</th>
+      <th align="left">Açıklama</th>
+      <th align="left">Kaynak</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="32" align="center" valign="middle"><img src="assets/logos/e-okul-plus.png" width="24" height="24" alt="" align="middle"></td>
+      <td width="180" align="left" valign="middle"><strong>e&#8209;Okul+</strong></td>
+      <td align="left" valign="middle">JavaScript · Manifest V3</td>
+      <td align="left" valign="middle">e-Okul üzerinde not, sınav/proje tarihleri, karne görüşleri, gelişim düzeyleri, kitaplık, çevrimdışı fotoğraf hazırlama ve sınıf listesi işlemlerini yerel olarak kolaylaştıran Chrome/Edge eklentisi.</td>
+      <td align="left" valign="middle"><a href="https://github.com/mburakharput/e-Okul-Plus">Kaynak kodu</a></td>
+    </tr>
+    <tr>
+      <td width="32" align="center" valign="middle"><img src="assets/logos/izrota.svg" width="24" height="24" alt="" align="middle"></td>
+      <td width="180" align="left" valign="middle"><strong>İzrota</strong></td>
+      <td align="left" valign="middle">JavaScript · Manifest V3</td>
+      <td align="left" valign="middle">Film ve dizi sayfalarında alternatif dosya, sezon parçası ve torrent bağlantılarını arayan Microsoft Edge eklentisi.</td>
+      <td align="left" valign="middle"><a href="https://github.com/mburakharput/izrota">Kaynak kodu</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
