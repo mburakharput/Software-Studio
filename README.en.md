@@ -44,7 +44,6 @@ I am an independent software developer building practical tools for everyday and
 | <img src="assets/logos/libretto.png" width="24" height="24" alt="">&nbsp; [**Libretto**](https://github.com/mburakharput/Libretto) | Python · FastAPI · SQLite | Local personal library with automated tracking of Turkish publishers’ book series and two-way Excel synchronization. |
 | <img src="assets/logos/monetra.png" width="24" height="24" alt="">&nbsp; [**Monetra**](https://github.com/mburakharput/Monetra) | Python · PySide6 · ONNX · JavaScript | Banknote and coin collection management, world currency atlas, local photo matching, valuation analysis and mobile collection companion (in development). |
 | <img src="assets/logos/ogretmen-asistani.png" width="24" height="24" alt="">&nbsp; [**Öğretmen Asistanı**](https://github.com/mburakharput/Ogretmen-Asistani) | Next.js · TypeScript · Electron | Desktop tools for exam preparation, listening assessments, local AI-assisted question suggestions and teacher workflows. |
-| <img src="assets/logos/e-okul-yardimcisi.png" width="24" height="24" alt="">&nbsp; [**e-Okul Yardımcısı**](https://github.com/mburakharput/e-Okul-Yardimcisi-Eklentisi) | JavaScript · Manifest V3 | Browser extension streamlining grades, dates, library records, photos and student lists in e-Okul. |
 
 #### Windows and desktop applications
 
@@ -64,6 +63,7 @@ I am an independent software developer building practical tools for everyday and
 
 | Project | Technology | Description |
 | --- | --- | --- |
+| <img src="assets/logos/e-okul-plus.png" width="24" height="24" alt="">&nbsp; [**e-Okul+**](https://github.com/mburakharput/e-Okul-Plus) | JavaScript · Manifest V3 | Local Chrome/Edge extension streamlining grades, exam/project dates, report card remarks, development levels, library records, offline photo preparation and class lists in e-Okul. |
 | <img src="assets/logos/izrota.svg" width="24" height="24" alt="">&nbsp; [**İzrota**](https://github.com/mburakharput/izrota) | JavaScript · Manifest V3 | Microsoft Edge extension for finding alternative file, season-part and torrent links on movie and TV pages. |
 
 ### Releases and architecture

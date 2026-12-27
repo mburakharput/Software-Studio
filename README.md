@@ -42,7 +42,6 @@ Projeler; **kullanıcı deneyimi, güvenilirlik, yerel veri kontrolü (local-fir
 | <img src="assets/logos/libretto.png" width="24" height="24" alt="">&nbsp; **Libretto** | Python · FastAPI · SQLite | Türkçe yayınevi kitap dizilerini otomatik takip eden, Excel listeleriyle çift yönlü senkronize çalışan yerel kişisel kütüphane uygulaması. | [Kaynak kodu](https://github.com/mburakharput/Libretto) |
 | <img src="assets/logos/monetra.png" width="24" height="24" alt="">&nbsp; **Monetra** | Python · PySide6 · ONNX · JavaScript | Banknot ve madeni para koleksiyonu, dünya paraları atlası, yerel fotoğraf eşleştirme, değer analizi ve mobil koleksiyon yardımcısı (geliştirme aşamasında). | [Kaynak kodu](https://github.com/mburakharput/Monetra) |
 | <img src="assets/logos/ogretmen-asistani.png" width="24" height="24" alt="">&nbsp; **Öğretmen Asistanı** | Next.js · TypeScript · Electron | Sınav hazırlama, dinleme sınavı, yerel yapay zekâ soru önerisi ve öğretmen iş akışlarını kolaylaştıran masaüstü uygulaması. | [Kaynak kodu](https://github.com/mburakharput/Ogretmen-Asistani) |
-| <img src="assets/logos/e-okul-yardimcisi.png" width="24" height="24" alt="">&nbsp; **e-Okul Yardımcısı** | JavaScript · Manifest V3 | e-Okul üzerindeki not, tarih, kitaplık, fotoğraf ve öğrenci listesi işlemlerini kolaylaştıran tarayıcı eklentisi. | [Kaynak kodu](https://github.com/mburakharput/e-Okul-Yardimcisi-Eklentisi) |
 
 #### 🖥️ Windows ve Masaüstü Uygulamaları
 
@@ -62,6 +61,7 @@ Projeler; **kullanıcı deneyimi, güvenilirlik, yerel veri kontrolü (local-fir
 
 | Proje | Teknoloji | Açıklama | Kaynak |
 | :--- | :--- | :--- | :--- |
+| <img src="assets/logos/e-okul-plus.png" width="24" height="24" alt="">&nbsp; **e-Okul+** | JavaScript · Manifest V3 | e-Okul üzerinde not, sınav/proje tarihleri, karne görüşleri, gelişim düzeyleri, kitaplık, çevrimdışı fotoğraf hazırlama ve sınıf listesi işlemlerini yerel olarak kolaylaştıran Chrome/Edge eklentisi. | [Kaynak kodu](https://github.com/mburakharput/e-Okul-Plus) |
 | <img src="assets/logos/izrota.svg" width="24" height="24" alt="">&nbsp; **İzrota** | JavaScript · Manifest V3 | Film ve dizi sayfalarında alternatif dosya, sezon parçası ve torrent bağlantılarını arayan Microsoft Edge eklentisi. | [Kaynak kodu](https://github.com/mburakharput/izrota) |
 
 ---
