@@ -45,26 +45,26 @@ I am an independent software developer building practical tools for everyday and
 <table>
   <thead>
     <tr>
-      <th colspan="2" width="220" align="left">Project</th>
+      <th colspan="2" width="245" align="left">Project</th>
       <th align="left">Technology</th>
       <th align="left">Description</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td width="32" align="center" valign="middle"><img src="assets/logos/libretto.png" width="24" height="24" alt="" align="middle"></td>
+      <td width="60" align="center" valign="middle"><img src="assets/logos/libretto.png" width="24" height="24" alt="" align="absmiddle"></td>
       <td width="180" align="left" valign="middle"><a href="https://github.com/mburakharput/Libretto"><strong>Libretto</strong></a></td>
       <td align="left" valign="middle">Python · FastAPI · SQLite</td>
       <td align="left" valign="middle">Local personal library with automated tracking of Turkish publishers’ book series and two-way Excel synchronization.</td>
     </tr>
     <tr>
-      <td width="32" align="center" valign="middle"><img src="assets/logos/monetra.png" width="24" height="24" alt="" align="middle"></td>
+      <td width="60" align="center" valign="middle"><img src="assets/logos/monetra.png" width="24" height="24" alt="" align="absmiddle"></td>
       <td width="180" align="left" valign="middle"><a href="https://github.com/mburakharput/Monetra"><strong>Monetra</strong></a></td>
       <td align="left" valign="middle">Python · PySide6 · ONNX · JavaScript</td>
       <td align="left" valign="middle">Banknote and coin collection management, world currency atlas, local photo matching, valuation analysis and mobile collection companion (in development).</td>
     </tr>
     <tr>
-      <td width="32" align="center" valign="middle"><img src="assets/logos/ogretmen-asistani.png" width="24" height="24" alt="" align="middle"></td>
+      <td width="60" align="center" valign="middle"><img src="assets/logos/ogretmen-asistani.png" width="24" height="24" alt="" align="absmiddle"></td>
       <td width="180" align="left" valign="middle"><a href="https://github.com/mburakharput/Ogretmen-Asistani"><strong>Öğretmen&nbsp;Asistanı</strong></a></td>
       <td align="left" valign="middle">Next.js · TypeScript · Electron</td>
       <td align="left" valign="middle">Desktop tools for exam preparation, listening assessments, local AI-assisted question suggestions and teacher workflows.</td>
@@ -77,68 +77,68 @@ I am an independent software developer building practical tools for everyday and
 <table>
   <thead>
     <tr>
-      <th colspan="2" width="220" align="left">Project</th>
+      <th colspan="2" width="245" align="left">Project</th>
       <th align="left">Technology</th>
       <th align="left">Description</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td width="32" align="center" valign="middle"><img src="assets/logos/fm-origins.png" width="24" height="24" alt="" align="middle"></td>
+      <td width="60" align="center" valign="middle"><img src="assets/logos/fm-origins.png" width="24" height="24" alt="" align="absmiddle"></td>
       <td width="180" align="left" valign="middle"><a href="https://github.com/mburakharput/FM-Origins"><strong>FM&nbsp;Origins</strong></a></td>
       <td align="left" valign="middle">C# · .NET 8 · Avalonia UI · SQLite</td>
       <td align="left" valign="middle">Football Manager 26 player heritage research, dual citizenship and national team eligibility management, with review and editor-data export.</td>
     </tr>
     <tr>
-      <td width="32" align="center" valign="middle"><img src="assets/logos/mediasist.png" width="24" height="24" alt="" align="middle"></td>
+      <td width="60" align="center" valign="middle"><img src="assets/logos/mediasist.png" width="24" height="24" alt="" align="absmiddle"></td>
       <td width="180" align="left" valign="middle"><a href="https://github.com/mburakharput/MediAsist"><strong>MediAsist</strong></a></td>
       <td align="left" valign="middle">Rust · Tauri 2 · React</td>
       <td align="left" valign="middle">Movie and TV archive organization, renaming, subtitles and MKV processing.</td>
     </tr>
     <tr>
-      <td width="32" align="center" valign="middle"><img src="assets/logos/packpilot.png" width="24" height="24" alt="" align="middle"></td>
+      <td width="60" align="center" valign="middle"><img src="assets/logos/packpilot.png" width="24" height="24" alt="" align="absmiddle"></td>
       <td width="180" align="left" valign="middle"><a href="https://github.com/mburakharput/PackPilot"><strong>PackPilot</strong></a></td>
       <td align="left" valign="middle">Python · PySide6</td>
       <td align="left" valign="middle">Multi-stack build, regression testing, Windows Sandbox validation and release management.</td>
     </tr>
     <tr>
-      <td width="32" align="center" valign="middle"><img src="assets/logos/paranoya.png" width="24" height="24" alt="" align="middle"></td>
+      <td width="60" align="center" valign="middle"><img src="assets/logos/paranoya.png" width="24" height="24" alt="" align="absmiddle"></td>
       <td width="180" align="left" valign="middle"><a href="https://github.com/mburakharput/ParaNoya"><strong>ParaNoya</strong></a></td>
       <td align="left" valign="middle">Python · PySide6</td>
       <td align="left" valign="middle">Personal and household finance, bank accounts, credit cards, installments and document management.</td>
     </tr>
     <tr>
-      <td width="32" align="center" valign="middle"><img src="assets/logos/rundows.svg" width="24" height="24" alt="" align="middle"></td>
+      <td width="60" align="center" valign="middle"><img src="assets/logos/rundows.svg" width="24" height="24" alt="" align="absmiddle"></td>
       <td width="180" align="left" valign="middle"><a href="https://github.com/mburakharput/RunDows"><strong>RunDows</strong></a></td>
       <td align="left" valign="middle">Python · PySide6</td>
       <td align="left" valign="middle">Windows application installation and updates, OEM driver discovery, driver backup and system maintenance.</td>
     </tr>
     <tr>
-      <td width="32" align="center" valign="middle"><img src="assets/logos/mizansen.png" width="24" height="24" alt="" align="middle"></td>
+      <td width="60" align="center" valign="middle"><img src="assets/logos/mizansen.png" width="24" height="24" alt="" align="absmiddle"></td>
       <td width="180" align="left" valign="middle"><a href="https://github.com/mburakharput/Mizansen"><strong>Mizansen</strong></a></td>
       <td align="left" valign="middle">Python · PySide6 · ONNX</td>
       <td align="left" valign="middle">Local photo and video archive with face matching, intelligent grouping and safe folder organization.</td>
     </tr>
     <tr>
-      <td width="32" align="center" valign="middle"><img src="assets/logos/video-rip-studio.png" width="24" height="24" alt="" align="middle"></td>
+      <td width="60" align="center" valign="middle"><img src="assets/logos/video-rip-studio.png" width="24" height="24" alt="" align="absmiddle"></td>
       <td width="180" align="left" valign="middle"><a href="https://github.com/mburakharput/Video-Rip-Studio"><strong>Video&nbsp;Rip&nbsp;Studio</strong></a></td>
       <td align="left" valign="middle">Python · PySide6 · FFmpeg</td>
       <td align="left" valign="middle">FFmpeg-based video conversion, filtering, comparison and recoverable job queues.</td>
     </tr>
     <tr>
-      <td width="32" align="center" valign="middle"><img src="assets/logos/playlist-studio.png" width="24" height="24" alt="" align="middle"></td>
+      <td width="60" align="center" valign="middle"><img src="assets/logos/playlist-studio.png" width="24" height="24" alt="" align="absmiddle"></td>
       <td width="180" align="left" valign="middle"><a href="https://github.com/mburakharput/Playlist-Studio"><strong>Playlist&nbsp;Studio</strong></a></td>
       <td align="left" valign="middle">Python · Tkinter · Spotify</td>
       <td align="left" valign="middle">Spotify playlist organization, comparison, import, backup and tempo-category classification.</td>
     </tr>
     <tr>
-      <td width="32" align="center" valign="middle"><img src="assets/logos/zapsnap.png" width="24" height="24" alt="" align="middle"></td>
+      <td width="60" align="center" valign="middle"><img src="assets/logos/zapsnap.png" width="24" height="24" alt="" align="absmiddle"></td>
       <td width="180" align="left" valign="middle"><a href="https://github.com/mburakharput/ZapSnap"><strong>ZapSnap</strong></a></td>
       <td align="left" valign="middle">Python · PySide6</td>
       <td align="left" valign="middle">TV channel list sorting, filtering, automatic classification and device-format import.</td>
     </tr>
     <tr>
-      <td width="32" align="center" valign="middle"><img src="assets/logos/kapcatch.png" width="24" height="24" alt="" align="middle"></td>
+      <td width="60" align="center" valign="middle"><img src="assets/logos/kapcatch.png" width="24" height="24" alt="" align="absmiddle"></td>
       <td width="180" align="left" valign="middle"><a href="https://github.com/mburakharput/Kapcatch"><strong>Kapcatch</strong></a></td>
       <td align="left" valign="middle">Python · PySide6 · React</td>
       <td align="left" valign="middle">Desktop companion for Chrome and Edge, supporting user-approved web media downloads and batch image ZIP exports.</td>
@@ -151,20 +151,20 @@ I am an independent software developer building practical tools for everyday and
 <table>
   <thead>
     <tr>
-      <th colspan="2" width="220" align="left">Project</th>
+      <th colspan="2" width="245" align="left">Project</th>
       <th align="left">Technology</th>
       <th align="left">Description</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td width="32" align="center" valign="middle"><img src="assets/logos/e-okul-plus.png" width="24" height="24" alt="" align="middle"></td>
+      <td width="60" align="center" valign="middle"><img src="assets/logos/e-okul-plus.png" width="24" height="24" alt="" align="absmiddle"></td>
       <td width="180" align="left" valign="middle"><a href="https://github.com/mburakharput/e-Okul-Plus"><strong>e&#8209;Okul+</strong></a></td>
       <td align="left" valign="middle">JavaScript · Manifest V3</td>
       <td align="left" valign="middle">Local Chrome/Edge extension streamlining grades, exam/project dates, report card remarks, development levels, library records, offline photo preparation and class lists in e-Okul.</td>
     </tr>
     <tr>
-      <td width="32" align="center" valign="middle"><img src="assets/logos/izrota.svg" width="24" height="24" alt="" align="middle"></td>
+      <td width="60" align="center" valign="middle"><img src="assets/logos/izrota.svg" width="24" height="24" alt="" align="absmiddle"></td>
       <td width="180" align="left" valign="middle"><a href="https://github.com/mburakharput/izrota"><strong>İzrota</strong></a></td>
       <td align="left" valign="middle">JavaScript · Manifest V3</td>
       <td align="left" valign="middle">Microsoft Edge extension for finding alternative file, season-part and torrent links on movie and TV pages.</td>
