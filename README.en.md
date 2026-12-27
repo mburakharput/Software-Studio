@@ -11,11 +11,12 @@
 </p>
 
 [![GitHub](https://img.shields.io/badge/GitHub-mburakharput-181717?style=for-the-badge&logo=github)](https://github.com/mburakharput)
-[![Projects](https://img.shields.io/badge/Projects-14-4F46E5?style=for-the-badge)](#project-catalog)
+[![Projects](https://img.shields.io/badge/Projects-15-4F46E5?style=for-the-badge)](#project-catalog)
 [![Releases](https://img.shields.io/badge/Windows-Releases-0078D4?style=for-the-badge&logo=windows)](https://github.com/mburakharput/Software-Releases/releases)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react)
 ![Tauri](https://img.shields.io/badge/Tauri-168D9C?style=for-the-badge&logo=tauri)
@@ -51,6 +52,7 @@ I am an independent software developer building practical tools for everyday and
 
 | Project | Technology | Description |
 | --- | --- | --- |
+| <img src="assets/logos/fm-origins.png" width="24" height="24" alt="">&nbsp; [**FM Origins**](https://github.com/mburakharput/FM-Origins) | C# · .NET 8 · Avalonia UI · SQLite | Football Manager 26 player heritage research, dual citizenship and national team eligibility management, with review and editor-data export. |
 | <img src="assets/logos/mediasist.png" width="24" height="24" alt="">&nbsp; [**MediAsist**](https://github.com/mburakharput/MediAsist) | Rust · Tauri 2 · React | Movie and TV archive organization, renaming, subtitles and MKV processing. |
 | <img src="assets/logos/packpilot.png" width="24" height="24" alt="">&nbsp; [**PackPilot**](https://github.com/mburakharput/PackPilot) | Python · PySide6 | Multi-stack build, regression testing, Windows Sandbox validation and release management. |
 | <img src="assets/logos/paranoya.png" width="24" height="24" alt="">&nbsp; [**ParaNoya**](https://github.com/mburakharput/ParaNoya) | Python · PySide6 | Personal and household finance, bank accounts, credit cards, installments and document management. |
@@ -58,7 +60,7 @@ I am an independent software developer building practical tools for everyday and
 | <img src="assets/logos/mizansen.png" width="24" height="24" alt="">&nbsp; [**Mizansen**](https://github.com/mburakharput/Mizansen) | Python · PySide6 · ONNX | Local photo and video archive with face matching, intelligent grouping and safe folder organization. |
 | <img src="assets/logos/video-rip-studio.png" width="24" height="24" alt="">&nbsp; [**Video Rip Studio**](https://github.com/mburakharput/Video-Rip-Studio) | Python · PySide6 · FFmpeg | FFmpeg-based video conversion, filtering, comparison and recoverable job queues. |
 | <img src="assets/logos/playlist-studio.png" width="24" height="24" alt="">&nbsp; [**Playlist Studio**](https://github.com/mburakharput/Playlist-Studio) | Python · Tkinter · Spotify | Spotify playlist organization, comparison, import, backup and tempo-category classification. |
-| <img src="assets/logos/zapsnap.png" width="24" height="24" alt="">&nbsp; [**ZapSnap**](https://github.com/mburakharput/ZapSnap) | Python · Tkinter | TV channel list sorting, filtering, automatic classification and device-format import. |
+| <img src="assets/logos/zapsnap.png" width="24" height="24" alt="">&nbsp; [**ZapSnap**](https://github.com/mburakharput/ZapSnap) | Python · PySide6 | TV channel list sorting, filtering, automatic classification and device-format import. |
 | <img src="assets/logos/kapcatch.png" width="24" height="24" alt="">&nbsp; [**Kapcatch**](https://github.com/mburakharput/Kapcatch) | Python · PySide6 · React | Desktop companion for Chrome and Edge, supporting user-approved web media downloads and batch image ZIP exports. |
 
 #### Browser extensions
