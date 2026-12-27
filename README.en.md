@@ -44,31 +44,31 @@ I am an independent software developer building practical tools for everyday and
 
 | Project | Technology | Description |
 | --- | --- | --- |
-| <img src="assets/logos/libretto.png" width="24" height="24" alt="">&nbsp; [**Libretto**](https://github.com/mburakharput/Libretto) | Python · FastAPI · SQLite | Local personal library with automated tracking of Turkish publishers’ book series and two-way Excel synchronization. |
-| <img src="assets/logos/monetra.png" width="24" height="24" alt="">&nbsp; [**Monetra**](https://github.com/mburakharput/Monetra) | Python · PySide6 · ONNX · JavaScript | Banknote and coin collection management, world currency atlas, local photo matching, valuation analysis and mobile collection companion (in development). |
-| <img src="assets/logos/ogretmen-asistani.png" width="24" height="24" alt="">&nbsp; [**Öğretmen Asistanı**](https://github.com/mburakharput/Ogretmen-Asistani) | Next.js · TypeScript · Electron | Desktop tools for exam preparation, listening assessments, local AI-assisted question suggestions and teacher workflows. |
+| <img src="assets/logos/libretto.png" width="24" height="24" alt="">&nbsp;[**Libretto**](https://github.com/mburakharput/Libretto) | Python · FastAPI · SQLite | Local personal library with automated tracking of Turkish publishers’ book series and two-way Excel synchronization. |
+| <img src="assets/logos/monetra.png" width="24" height="24" alt="">&nbsp;[**Monetra**](https://github.com/mburakharput/Monetra) | Python · PySide6 · ONNX · JavaScript | Banknote and coin collection management, world currency atlas, local photo matching, valuation analysis and mobile collection companion (in development). |
+| <img src="assets/logos/ogretmen-asistani.png" width="24" height="24" alt="">&nbsp;[**Öğretmen&nbsp;Asistanı**](https://github.com/mburakharput/Ogretmen-Asistani) | Next.js · TypeScript · Electron | Desktop tools for exam preparation, listening assessments, local AI-assisted question suggestions and teacher workflows. |
 
 #### Windows and desktop applications
 
 | Project | Technology | Description |
 | --- | --- | --- |
-| <img src="assets/logos/fm-origins.png" width="24" height="24" alt="">&nbsp; [**FM Origins**](https://github.com/mburakharput/FM-Origins) | C# · .NET 8 · Avalonia UI · SQLite | Football Manager 26 player heritage research, dual citizenship and national team eligibility management, with review and editor-data export. |
-| <img src="assets/logos/mediasist.png" width="24" height="24" alt="">&nbsp; [**MediAsist**](https://github.com/mburakharput/MediAsist) | Rust · Tauri 2 · React | Movie and TV archive organization, renaming, subtitles and MKV processing. |
-| <img src="assets/logos/packpilot.png" width="24" height="24" alt="">&nbsp; [**PackPilot**](https://github.com/mburakharput/PackPilot) | Python · PySide6 | Multi-stack build, regression testing, Windows Sandbox validation and release management. |
-| <img src="assets/logos/paranoya.png" width="24" height="24" alt="">&nbsp; [**ParaNoya**](https://github.com/mburakharput/ParaNoya) | Python · PySide6 | Personal and household finance, bank accounts, credit cards, installments and document management. |
-| <img src="assets/logos/rundows.svg" width="24" height="24" alt="">&nbsp; [**RunDows**](https://github.com/mburakharput/RunDows) | Python · PySide6 | Windows application installation and updates, OEM driver discovery, driver backup and system maintenance. |
-| <img src="assets/logos/mizansen.png" width="24" height="24" alt="">&nbsp; [**Mizansen**](https://github.com/mburakharput/Mizansen) | Python · PySide6 · ONNX | Local photo and video archive with face matching, intelligent grouping and safe folder organization. |
-| <img src="assets/logos/video-rip-studio.png" width="24" height="24" alt="">&nbsp; [**Video Rip Studio**](https://github.com/mburakharput/Video-Rip-Studio) | Python · PySide6 · FFmpeg | FFmpeg-based video conversion, filtering, comparison and recoverable job queues. |
-| <img src="assets/logos/playlist-studio.png" width="24" height="24" alt="">&nbsp; [**Playlist Studio**](https://github.com/mburakharput/Playlist-Studio) | Python · Tkinter · Spotify | Spotify playlist organization, comparison, import, backup and tempo-category classification. |
-| <img src="assets/logos/zapsnap.png" width="24" height="24" alt="">&nbsp; [**ZapSnap**](https://github.com/mburakharput/ZapSnap) | Python · PySide6 | TV channel list sorting, filtering, automatic classification and device-format import. |
-| <img src="assets/logos/kapcatch.png" width="24" height="24" alt="">&nbsp; [**Kapcatch**](https://github.com/mburakharput/Kapcatch) | Python · PySide6 · React | Desktop companion for Chrome and Edge, supporting user-approved web media downloads and batch image ZIP exports. |
+| <img src="assets/logos/fm-origins.png" width="24" height="24" alt="">&nbsp;[**FM&nbsp;Origins**](https://github.com/mburakharput/FM-Origins) | C# · .NET 8 · Avalonia UI · SQLite | Football Manager 26 player heritage research, dual citizenship and national team eligibility management, with review and editor-data export. |
+| <img src="assets/logos/mediasist.png" width="24" height="24" alt="">&nbsp;[**MediAsist**](https://github.com/mburakharput/MediAsist) | Rust · Tauri 2 · React | Movie and TV archive organization, renaming, subtitles and MKV processing. |
+| <img src="assets/logos/packpilot.png" width="24" height="24" alt="">&nbsp;[**PackPilot**](https://github.com/mburakharput/PackPilot) | Python · PySide6 | Multi-stack build, regression testing, Windows Sandbox validation and release management. |
+| <img src="assets/logos/paranoya.png" width="24" height="24" alt="">&nbsp;[**ParaNoya**](https://github.com/mburakharput/ParaNoya) | Python · PySide6 | Personal and household finance, bank accounts, credit cards, installments and document management. |
+| <img src="assets/logos/rundows.svg" width="24" height="24" alt="">&nbsp;[**RunDows**](https://github.com/mburakharput/RunDows) | Python · PySide6 | Windows application installation and updates, OEM driver discovery, driver backup and system maintenance. |
+| <img src="assets/logos/mizansen.png" width="24" height="24" alt="">&nbsp;[**Mizansen**](https://github.com/mburakharput/Mizansen) | Python · PySide6 · ONNX | Local photo and video archive with face matching, intelligent grouping and safe folder organization. |
+| <img src="assets/logos/video-rip-studio.png" width="24" height="24" alt="">&nbsp;[**Video&nbsp;Rip&nbsp;Studio**](https://github.com/mburakharput/Video-Rip-Studio) | Python · PySide6 · FFmpeg | FFmpeg-based video conversion, filtering, comparison and recoverable job queues. |
+| <img src="assets/logos/playlist-studio.png" width="24" height="24" alt="">&nbsp;[**Playlist&nbsp;Studio**](https://github.com/mburakharput/Playlist-Studio) | Python · Tkinter · Spotify | Spotify playlist organization, comparison, import, backup and tempo-category classification. |
+| <img src="assets/logos/zapsnap.png" width="24" height="24" alt="">&nbsp;[**ZapSnap**](https://github.com/mburakharput/ZapSnap) | Python · PySide6 | TV channel list sorting, filtering, automatic classification and device-format import. |
+| <img src="assets/logos/kapcatch.png" width="24" height="24" alt="">&nbsp;[**Kapcatch**](https://github.com/mburakharput/Kapcatch) | Python · PySide6 · React | Desktop companion for Chrome and Edge, supporting user-approved web media downloads and batch image ZIP exports. |
 
 #### Browser extensions
 
 | Project | Technology | Description |
 | --- | --- | --- |
-| <img src="assets/logos/e-okul-plus.png" width="24" height="24" alt="">&nbsp; [**e-Okul+**](https://github.com/mburakharput/e-Okul-Plus) | JavaScript · Manifest V3 | Local Chrome/Edge extension streamlining grades, exam/project dates, report card remarks, development levels, library records, offline photo preparation and class lists in e-Okul. |
-| <img src="assets/logos/izrota.svg" width="24" height="24" alt="">&nbsp; [**İzrota**](https://github.com/mburakharput/izrota) | JavaScript · Manifest V3 | Microsoft Edge extension for finding alternative file, season-part and torrent links on movie and TV pages. |
+| <img src="assets/logos/e-okul-plus.png" width="24" height="24" alt="">&nbsp;[**e-Okul+**](https://github.com/mburakharput/e-Okul-Plus) | JavaScript · Manifest V3 | Local Chrome/Edge extension streamlining grades, exam/project dates, report card remarks, development levels, library records, offline photo preparation and class lists in e-Okul. |
+| <img src="assets/logos/izrota.svg" width="24" height="24" alt="">&nbsp;[**İzrota**](https://github.com/mburakharput/izrota) | JavaScript · Manifest V3 | Microsoft Edge extension for finding alternative file, season-part and torrent links on movie and TV pages. |
 
 ### Releases and architecture
 
