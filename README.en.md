@@ -6,7 +6,9 @@
 
 **Desktop applications · Developer tools · Education · Media · Browser extensions**
 
-[![English](https://img.shields.io/badge/Language-English-2563EB?style=for-the-badge)](README.en.md) [![Türkçe](https://img.shields.io/badge/Dil-Türkçe-E30A17?style=for-the-badge)](README.md)
+<p align="center">
+  <a href="README.md"><img src="docs/readme-assets/tr.svg" width="24" height="16" alt="" />&nbsp; Türkçe</a> · <a href="README.en.md"><img src="docs/readme-assets/gb.svg" width="24" height="16" alt="" />&nbsp; English</a>
+</p>
 
 [![GitHub](https://img.shields.io/badge/GitHub-mburakharput-181717?style=for-the-badge&logo=github)](https://github.com/mburakharput)
 [![Projects](https://img.shields.io/badge/Projects-14-4F46E5?style=for-the-badge)](#project-catalog)
